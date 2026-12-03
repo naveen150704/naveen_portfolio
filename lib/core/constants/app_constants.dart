@@ -17,7 +17,7 @@ class AppConstants {
 
   // Configurable Social Links
   static const String linkedinUrl = 'https://linkedin.com/in/naveenkumarvadduri';
-  static const String githubUrl = 'https://github.com/naveenkumarvadduri';
+  static const String githubUrl = 'https://github.com/naveen150704';
   static const String resumeUrl = 'assets/resume.pdf';
 
   // Navigation Sections
